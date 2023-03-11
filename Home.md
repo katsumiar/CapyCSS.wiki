@@ -6,6 +6,7 @@ This Wiki provides information on how to use CapyCSS and its features. Specifica
 * Getting Started with CapyCSS
 * Creating Scripts
 * Script execution flow
+* Converts to C# programs
 
 Let's use CapyCSS to easily create scripts!
 
@@ -39,6 +40,11 @@ This script performs actions along the direction of the arrow. Specifically, it 
 
 Delegate types such as Action call the connected nodes when referencing the arguments received within the node. This is because the delegate variable wraps the node call processing to call the node and return the result.
 ![image](https://user-images.githubusercontent.com/63950487/224516356-cfe173fb-81d5-47a7-857b-4099205b2e6a.png)
+
+# Converts to C# programs
+By checking the "Entry Point" in the node, you can enable the "C#" tool feature. This feature converts scripts into C# programs. However, the current functionality is not very accurate. 
+![image](https://user-images.githubusercontent.com/63950487/224516519-ce3a6096-8645-4a3b-a07f-b2f23a769e8d.png)
+
 
 ## License
 CapyCSS is open source software released under the [MIT License](https://github.com/katsumiar/CapyCSS/blob/main/LICENSE). [![MIT License](http://img.shields.io/badge/license-MIT-blue.svg?style=flat)](LICENSE)
