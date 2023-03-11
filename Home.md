@@ -4,9 +4,7 @@ CapyCSS is a visual scripting tool for C# that enables node-based programming. B
 This Wiki provides information on how to use CapyCSS and its features. Specifically, the following pages are available:
 
 * Getting Started with CapyCSS
-* Using Nodes
 * Creating Scripts
-* Frequently Asked Questions
 
 Let's use CapyCSS to easily create scripts!
 
@@ -28,7 +26,7 @@ Importing a DLL alone is not enough; you must also import the namespace to prepa
 ![image](https://user-images.githubusercontent.com/63950487/224488349-30b8e087-eca0-48cb-aec5-40e7b5d6a1da.png)
 ![image](https://user-images.githubusercontent.com/63950487/224488356-6f62a281-62b4-427a-b817-ee0c99b6871b.png)
 
-# Using Nodes
+# Creating Scripts
 Let's write a script to obtain the maximum value from a double-type array. We import the MathNet.Numerics.Statistics namespace, place a list-type node that contains double-type elements, create an array from that node, and connect it to MathNet.Numerics.Statistics.Maximum(double[]).
 
 In CapyCSS, the Sequence serves as the starting point of execution. For this case, we place a ResultSequence node, connect it to its result, and execute "Run." As a result, 7 is returned.
