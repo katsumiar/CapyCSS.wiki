@@ -38,7 +38,7 @@ In CapyCSS, the Sequence serves as the starting point of execution. For this cas
 This script performs actions along the direction of the arrow. Specifically, it receives arguments to process a node, but if the argument is connected to another node, it processes the connected node and obtains the answer. All necessary nodes are processed in this way.
 
 Delegate types such as Action call the connected nodes when referencing the arguments received within the node. This is because the delegate variable wraps the node call processing to call the node and return the result.
-![image](https://user-images.githubusercontent.com/63950487/224516141-8e465674-2fdb-493a-8015-6bca416b0cec.png)
+![image](https://user-images.githubusercontent.com/63950487/224516356-cfe173fb-81d5-47a7-857b-4099205b2e6a.png)
 
 ## License
 CapyCSS is open source software released under the [MIT License](https://github.com/katsumiar/CapyCSS/blob/main/LICENSE). [![MIT License](http://img.shields.io/badge/license-MIT-blue.svg?style=flat)](LICENSE)
