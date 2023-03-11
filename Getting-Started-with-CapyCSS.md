@@ -11,6 +11,7 @@ To import a DLL file, select "Import DLL". As an example, we downloaded and impo
 
 Importing a DLL alone is not enough; you must also import the namespace to prepare it for use. In this case, enter "MathNet.Numerics" into the "Namespace" field and click "Import". Then, use "Add New CBS File" to create a new script page, and in the page, press the middle mouse button to open the command window. From there, navigate to "Program" > "Import" > "namespace MathNet.Numerics" to access the namespace.
 
-![image](https://user-images.githubusercontent.com/63950487/224487384-c2aae723-35bf-4b24-82f4-a7aa54f68748.png)
 ![image](https://user-images.githubusercontent.com/63950487/224486414-d3be41a7-9f13-41f0-ac61-ad78cdfeba5d.png)
+![image](https://user-images.githubusercontent.com/63950487/224487919-15a88840-733e-4768-9404-55d6a017f3f8.png)
+![image](https://user-images.githubusercontent.com/63950487/224487936-0ec1590d-c77a-4a91-87f8-f8d4b5abae7c.png)
 ![image](https://user-images.githubusercontent.com/63950487/224487606-e2ceb4eb-2f36-49e5-9ccd-b1b7df0cb690.png)
