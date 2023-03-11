@@ -11,7 +11,7 @@ To import a DLL file, select "Import DLL". As an example, we downloaded and impo
 
 Importing a DLL alone is not enough; you must also import the namespace to prepare it for use. In this case, enter "MathNet.Numerics" into the "Namespace" field and click "Import". Then, use "Add New CBS File" to create a new script page, and in the page, press the middle mouse button to open the command window. From there, navigate to "Program" > "Import" > "namespace MathNet.Numerics" to access the namespace.
 
-![image](https://user-images.githubusercontent.com/63950487/224486414-d3be41a7-9f13-41f0-ac61-ad78cdfeba5d.png)
-![image](https://user-images.githubusercontent.com/63950487/224487919-15a88840-733e-4768-9404-55d6a017f3f8.png)
-![image](https://user-images.githubusercontent.com/63950487/224487936-0ec1590d-c77a-4a91-87f8-f8d4b5abae7c.png)
-![image](https://user-images.githubusercontent.com/63950487/224487606-e2ceb4eb-2f36-49e5-9ccd-b1b7df0cb690.png)
+![image](https://user-images.githubusercontent.com/63950487/224488331-0a51b7ae-4d65-4d73-aaf5-63935da7d48a.png)
+![image](https://user-images.githubusercontent.com/63950487/224488339-a0006613-e613-46c7-8eca-eb34108b6575.png)
+![image](https://user-images.githubusercontent.com/63950487/224488349-30b8e087-eca0-48cb-aec5-40e7b5d6a1da.png)
+![image](https://user-images.githubusercontent.com/63950487/224488356-6f62a281-62b4-427a-b817-ee0c99b6871b.png)
