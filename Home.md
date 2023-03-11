@@ -4,7 +4,7 @@ CapyCSS is a visual scripting tool for C# that enables node-based programming. B
 This Wiki provides information on how to use CapyCSS and its features. Specifically, the following pages are available:
 
 * [[Getting Started with CapyCSS|Getting Started with CapyCSS]]
-* Using Nodes
+* [[Using Nodes|Using Nodes]]
 * Creating Scripts
 * Frequently Asked Questions
 
