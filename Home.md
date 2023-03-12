@@ -7,6 +7,7 @@ This Wiki provides information on how to use CapyCSS and its features. Specifica
 * Creating Scripts
 * Script execution flow
 * Converts to C# programs
+* Text area
 
 Let's use CapyCSS to easily create scripts!
 
@@ -45,6 +46,9 @@ Delegate types such as Action call the connected nodes when referencing the argu
 By checking the "Entry Point" in the node, you can enable the "C#" tool feature. This feature converts scripts into C# programs. However, the current functionality is not very accurate. 
 ![image](https://user-images.githubusercontent.com/63950487/224516519-ce3a6096-8645-4a3b-a07f-b2f23a769e8d.png)
 
+# Text area
+The text area groups nodes together. Nodes that are grouped will move together with the text box when it is moved.
+![TextArea](https://user-images.githubusercontent.com/63950487/224526247-3925999e-6553-4bb7-b9fc-2bae7954495b.gif)
 
 # License
 CapyCSS is open source software released under the [MIT License](https://github.com/katsumiar/CapyCSS/blob/main/LICENSE). [![MIT License](http://img.shields.io/badge/license-MIT-blue.svg?style=flat)](LICENSE)
