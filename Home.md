@@ -41,6 +41,11 @@ This script performs actions along the direction of the arrow. Specifically, it 
 
 Delegate types such as Action call the connected nodes when referencing the arguments received within the node. This is because the delegate variable wraps the node call processing to call the node and return the result.
 ![image](https://user-images.githubusercontent.com/63950487/224516356-cfe173fb-81d5-47a7-857b-4099205b2e6a.png)
+### Dummy Arguments
+If arguments are passed when executing a delegate variable, the contents of the passed arguments can be referenced using a "DummyArguments" node. The script called from the delegate variable can receive the contents of the formal parameters using the "DummyArguments" node.<br>
+
+This script outputs the contents of a list until it reaches the "end" element.
+![image](https://user-images.githubusercontent.com/63950487/224526795-495ee61c-b1a5-4682-ad3b-d82be734fcd1.png)
 
 # Converts to C# programs
 By checking the "Entry Point" in the node, you can enable the "C#" tool feature. This feature converts scripts into C# programs. However, the current functionality is not very accurate. 
